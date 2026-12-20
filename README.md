@@ -2,7 +2,9 @@
 
 ### A random developer from Vietnam.
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=hunggisagoner&label=Profile views&color=0e75b6&style=flat" alt="hunggisagoner" /> </p>
+<p align="left">
+  <img src="https://komarev.com/ghpvc/?username=hunggisagoner&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />
+</p>
 
 - 🔭 I'm currently working on **[GDPlace](https://github.com/hunggisagoner/PresenceCraft), [PresenceCraft](https://github.com/hunggisagoner/PresenceCraft)**
 
